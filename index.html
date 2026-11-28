@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1D3557">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.json">
+<title>My day</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Lexend:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#1D3557;--sea:#2E6F73;--glass:#8DB8A8;--sand:#F4EBDD;--bg:#FBF7F0;--card:#fff;--ink:#1D3557;--soft:#4A5A70;--line:#E6DCCB;--me:#2F5D8C;--done:#E3EFEC}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Lexend,system-ui,sans-serif;font-size:18px;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:820px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+button{font:inherit;color:inherit;cursor:pointer}
+.head{background:var(--me);color:#fff;border-radius:22px;padding:14px 16px;display:flex;align-items:center;gap:10px}
+.head h1{font-family:Fredoka,sans-serif;font-weight:600;margin:0;font-size:1.6rem;flex:1}
+.mode{background:#fff;color:var(--navy);border:0;border-radius:999px;padding:8px 14px;font-weight:600;font-size:.9rem}
+.date{color:var(--soft);margin:10px 4px 0;font-size:1rem}
+.plan{background:var(--sand);border-radius:16px;padding:10px 14px;margin-top:10px;display:flex;gap:10px;align-items:center;font-weight:600}
+.tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:12px}
+.tab{background:var(--card);border:3px solid var(--line);border-radius:18px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;font-weight:600}
+.tab span{font-size:2rem}.tab[aria-pressed=true]{border-color:var(--sea)}
+.next{margin-top:12px;background:var(--sea);color:#fff;border-radius:20px;display:flex;align-items:center;gap:12px;padding:12px 14px}
+.next .e{font-size:2.2rem}.next b{flex:1;font-family:Fredoka,sans-serif;font-size:1.3rem;font-weight:600}
+.spk{flex:none;width:58px;height:58px;border-radius:50%;border:0;background:#fff;font-size:1.6rem;display:grid;place-items:center}
+.steps{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.row{display:flex;gap:10px}
+.step{flex:1;min-width:0;display:flex;align-items:center;gap:14px;background:var(--card);border:3px solid var(--line);border-radius:20px;padding:12px 14px;text-align:left}
+.step .e{font-size:2.6rem;flex:none}.step .l{flex:1;font-weight:600;font-size:1.2rem}
+.step .c{flex:none;width:38px;height:38px;border-radius:50%;border:3px solid var(--line);display:grid;place-items:center;font-size:1.3rem}
+.step.cur{border-color:var(--sea)}
+.step.done{background:var(--done);border-color:var(--glass)}.step.done .l{text-decoration:line-through;color:var(--soft)}.step.done .c{background:var(--sea);border-color:var(--sea);color:#fff}
+.opt{font-size:.8rem;color:var(--soft);font-weight:500;display:block}
+.side{flex:none;width:70px;border-radius:20px;border:3px solid var(--line);background:var(--card);font-size:1.6rem}
+.nnt{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:10px;margin-top:12px}
+.ncard{min-width:0;background:var(--card);border:3px solid var(--line);border-radius:22px;padding:14px 10px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.ncard small{font-weight:600;color:var(--soft);text-transform:uppercase;letter-spacing:.06em;font-size:.8rem}
+.ncard .e{font-size:3rem}.ncard.now{border-color:var(--sea)}.ncard.now .e{font-size:4.4rem}
+.ncard b{font-size:1.05rem}
+.alldone{margin-top:14px;background:var(--done);border-radius:20px;padding:18px;text-align:center;font-family:Fredoka,sans-serif;font-size:1.5rem}
+.sleeps{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px}
+.sl{background:var(--card);border:3px solid var(--line);border-radius:18px;padding:10px 14px;display:flex;align-items:center;gap:10px;font-weight:600}
+.sl .n{font-family:Fredoka,sans-serif;font-size:1.8rem;color:var(--sea)}
+@media (max-width:520px){.nnt{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">Loading…</div>
+<script>
+(function(){
+let D = null, routine = null;
+const app = document.getElementById("app");
+const pad = n => String(n).padStart(2,"0");
+const ymd = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const esc = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today = () => { const d = new Date(); d.setHours(0,0,0,0); return d; };
+const store = { get(k,def){ try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch(e){ return def; } }, set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} } };
+let voice = null;
+function pickVoice(){ try { const vs = speechSynthesis.getVoices(); voice = vs.find(v=>v.lang==="en-GB") || vs.find(v=>/^en/.test(v.lang)) || null; } catch(e){} }
+try { speechSynthesis.onvoiceschanged = pickVoice; pickVoice(); } catch(e){}
+function say(t){ try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = "en-GB"; if (voice) u.voice = voice; u.rate = .9; speechSynthesis.speak(u); } catch(e){} }
+function schoolOff(d){ if (d.getDay()===0||d.getDay()===6) return "Weekend"; const s = ymd(d); for (const [a,b,n] of D.schoolOff) if (s>=a && s<=b) return n; return null; }
+const plan = d => (D.plans||{})[ymd(d)] || null;
+function routinesToday(){
+  const d = today(), p = plan(d);
+  let base = p && p.replaceDay ? ["bed"] : !schoolOff(d) ? ["morning","after","bed"] : ["home","bed"];
+  if (p && p.routines) for (const k of Object.keys(p.routines)) if (!base.includes(k)) base.splice(base.length-1,0,k);
+  if (p && p.skip) base = base.filter(r=>!p.skip.includes(r));
+  return base;
+}
+const NAMES = {morning:["Morning","🌅"],after:["After school","🏠"],home:["Home day","🏡"],bed:["Bedtime","🌙"]};
+function stepsFor(r){ const p = plan(today()); return (p && p.routines && p.routines[r]) || D.steps[r] || []; }
+function defaultRoutine(rs){ const h = new Date().getHours(); if (h>=18 && rs.includes("bed")) return "bed"; if (h>=12 && rs.includes("after")) return "after"; return rs[0]; }
+const tickKey = () => `ticks-${ymd(today())}`;
+const ticks = () => store.get(tickKey(), {});
+function mode(){ return store.get("mode", D.view||"list"); }
+function sleeps(){
+  const t = today(), out = [];
+  const xmas = new Date(t.getFullYear(), 11, 25); if (xmas < t) xmas.setFullYear(xmas.getFullYear()+1);
+  const n = Math.round((xmas - t)/864e5); if (n>0 && n<=40) out.push(["🎄", n, "Christmas"]);
+  if (D.girlsAnchor){ const a = new Date(D.girlsAnchor+"T00:00"); for (let i=0;i<15;i++){ const d = new Date(t); d.setDate(d.getDate()+i); const diff = Math.round((d-a)/864e5); if ((((diff%14)+14)%14)===0){ if (i>0) out.push(["👧", i, "Nikita and Brooke come"]); break; } } }
+  return out;
+}
+function render(){
+  const rs = routinesToday(); if (!rs.includes(routine)) routine = defaultRoutine(rs);
+  const st = stepsFor(routine), tk = ticks(), done = s => !!tk[`${routine}:${s.id}`];
+  const open = st.filter(s=>!done(s)), first = open[0];
+  const d = new Date(), p = plan(today()), m = mode();
+  let body;
+  if (m==="nnt"){
+    const [a,b,c] = open;
+    const card = (s,lab,cls) => s ? `<button class="ncard ${cls}" data-${cls==="now"?"tick":"say"}="${esc(s.id)}"><small>${lab}</small><span class="e">${esc(s.pic)}</span><b>${esc(s.label)}</b></button>` : `<div class="ncard"><small>${lab}</small></div>`;
+    body = a ? `<div class="nnt">${card(a,"Now","now")}${card(b,"Next","nx")}${card(c,"Then","th")}</div>` : `<div class="alldone">All done! Well done, ${esc(D.name)}! ⭐</div>`;
+  } else {
+    body = `<div class="steps">${st.map(s=>`<div class="row"><button class="step${done(s)?" done":""}${first&&s.id===first.id?" cur":""}" data-tick="${esc(s.id)}" aria-pressed="${done(s)}"><span class="e">${esc(s.pic)}</span><span class="l">${esc(s.label)}${s.optional?`<span class="opt">Sometimes</span>`:""}</span><span class="c">${done(s)?"✓":""}</span></button><button class="side" data-say="${esc(s.id)}" aria-label="Say ${esc(s.label)}">🔊</button></div>`).join("")}</div>${!first?`<div class="alldone">All done! Well done, ${esc(D.name)}! ⭐</div>`:""}`;
+  }
+  const sl = sleeps();
+  app.innerHTML = `<div class="head"><h1 data-name>${esc(D.name)}</h1><button class="mode" data-mode>${m==="nnt"?"☰ List":"⏭ Now Next Then"}</button></div>
+  <p class="date">${DAYS[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]}</p>
+  ${p&&p.title?`<div class="plan"><span style="font-size:1.8rem">${esc(p.pic||"⭐")}</span>${esc(p.title)}<button class="spk" style="margin-left:auto;width:46px;height:46px" data-sayt="${esc(p.title)}">🔊</button></div>`:""}
+  ${rs.length>1?`<div class="tabs">${rs.map(r=>`<button class="tab" data-r="${r}" aria-pressed="${r===routine}"><span>${NAMES[r]?NAMES[r][1]:"⭐"}</span>${esc(NAMES[r]?NAMES[r][0]:r)}</button>`).join("")}</div>`:""}
+  <div class="next"><span class="e">👋</span><b>What's next?</b><button class="spk" data-next aria-label="Say what's next">🔊</button></div>
+  ${body}
+  ${sl.length?`<div class="sleeps">${sl.map(([e,n,t])=>`<button class="sl" data-sayt="${n} ${n===1?"sleep":"sleeps"} until ${esc(t)}"><span style="font-size:1.8rem">${e}</span><span class="n">${n}</span>${n===1?"sleep":"sleeps"} until ${esc(t)}</button>`).join("")}</div>`:""}`;
+}
+app.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const st = stepsFor(routine);
+  if (b.dataset.r){ routine = b.dataset.r; say(NAMES[routine]?NAMES[routine][0]:routine); return render(); }
+  if (b.hasAttribute("data-mode")){ const m = mode()==="nnt" ? "list" : "nnt"; store.set("mode", m); say(m==="nnt"?"Now, next, then":"List"); return render(); }
+  if (b.dataset.sayt) return say(b.dataset.sayt);
+  if (b.hasAttribute("data-next")){ const tk = ticks(); const s = st.find(s=>!tk[`${routine}:${s.id}`]); return say(s ? `Next: ${s.label}` : "All done! Well done!"); }
+  if (b.dataset.say){ const s = st.find(x=>x.id===b.dataset.say); if (s) say(s.label); return; }
+  if (b.dataset.tick){ const tk = ticks(), k = `${routine}:${b.dataset.tick}`, s = st.find(x=>x.id===b.dataset.tick);
+    if (tk[k]) delete tk[k]; else { tk[k] = 1; if (s) say(`${s.label}. Done!`); }
+    store.set(tickKey(), tk); const open = st.filter(x=>!tk[`${routine}:${x.id}`]); if (!open.length) setTimeout(()=>say("All done! Well done!"), 1200); render(); }
+});
+// tidy old ticks
+try { const keep = new Date(); keep.setDate(keep.getDate()-7); for (let i=localStorage.length-1;i>=0;i--){ const k = localStorage.key(i); if (k && k.startsWith("ticks-") && k.slice(6) < ymd(keep)) localStorage.removeItem(k); } } catch(e){}
+async function load(){
+  try { const r = await fetch("data.json?t="+Date.now(), {cache:"no-store"}); D = await r.json(); store.set("data", D); }
+  catch(e){ D = store.get("data", null); }
+  if (!D){ app.textContent = "Can't load right now. Check the internet and try again."; return; }
+  render();
+}
+load();
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+setInterval(() => { if (!document.hidden) render(); }, 60000);
+})();
+</script>
+</body>
+</html>

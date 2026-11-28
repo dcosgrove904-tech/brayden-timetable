@@ -1,0 +1,220 @@
+{
+ "name": "Brayden",
+ "view": "list",
+ "steps": {
+  "morning": [
+   {
+    "id": "wake",
+    "label": "Wake up",
+    "pic": "☀️"
+   },
+   {
+    "id": "ipad1",
+    "label": "Get iPad",
+    "pic": "📱"
+   },
+   {
+    "id": "bfast",
+    "label": "Breakfast: Belvita and juice",
+    "pic": "🧃"
+   },
+   {
+    "id": "cave",
+    "label": "iPad in the little man cave",
+    "pic": "🛏️"
+   },
+   {
+    "id": "dress",
+    "label": "Get dressed",
+    "pic": "👕"
+   },
+   {
+    "id": "makebed",
+    "label": "Make my bed",
+    "pic": "🛏️"
+   },
+   {
+    "id": "shoes",
+    "label": "Shoes on",
+    "pic": "👟"
+   },
+   {
+    "id": "jacket",
+    "label": "Jacket on",
+    "pic": "🧥"
+   },
+   {
+    "id": "bag",
+    "label": "School bag on",
+    "pic": "🎒"
+   },
+   {
+    "id": "wait",
+    "label": "Wait for the bus",
+    "pic": "🚏"
+   },
+   {
+    "id": "bus",
+    "label": "Get on the bus",
+    "pic": "🚌"
+   }
+  ],
+  "after": [
+   {
+    "id": "home",
+    "label": "Home",
+    "pic": "🏠"
+   },
+   {
+    "id": "ipad2",
+    "label": "iPad",
+    "pic": "📱"
+   },
+   {
+    "id": "snack",
+    "label": "Snack",
+    "pic": "🍎"
+   },
+   {
+    "id": "play",
+    "label": "Play",
+    "pic": "🚗"
+   },
+   {
+    "id": "dinner",
+    "label": "Dinner",
+    "pic": "🍽️"
+   }
+  ],
+  "home": [
+   {
+    "id": "wake",
+    "label": "Wake up",
+    "pic": "☀️"
+   },
+   {
+    "id": "cave",
+    "label": "iPad in the little man cave",
+    "pic": "🛏️"
+   },
+   {
+    "id": "bfast",
+    "label": "Breakfast: Belvita and juice",
+    "pic": "🧃"
+   },
+   {
+    "id": "dress",
+    "label": "Get dressed",
+    "pic": "👕"
+   },
+   {
+    "id": "makebed",
+    "label": "Make my bed",
+    "pic": "🛏️"
+   },
+   {
+    "id": "play",
+    "label": "Play",
+    "pic": "🚗"
+   },
+   {
+    "id": "lunch",
+    "label": "Lunch",
+    "pic": "🥪"
+   },
+   {
+    "id": "snack",
+    "label": "Snack",
+    "pic": "🍎"
+   },
+   {
+    "id": "dinner",
+    "label": "Dinner",
+    "pic": "🍽️"
+   }
+  ],
+  "bed": [
+   {
+    "id": "juice",
+    "label": "Bedtime juice",
+    "pic": "🧃"
+   },
+   {
+    "id": "shower",
+    "label": "Shower",
+    "pic": "🚿",
+    "optional": true
+   },
+   {
+    "id": "teeth",
+    "label": "Teeth brushed",
+    "pic": "🪥"
+   },
+   {
+    "id": "bed",
+    "label": "Bed",
+    "pic": "🛏️"
+   },
+   {
+    "id": "night",
+    "label": "Good night from Mummy and Daddy",
+    "pic": "💤"
+   }
+  ]
+ },
+ "schoolOff": [
+  [
+   "2026-09-11",
+   "2026-09-14",
+   "Autumn holiday"
+  ],
+  [
+   "2026-10-12",
+   "2026-10-19",
+   "October holiday"
+  ],
+  [
+   "2026-12-21",
+   "2027-01-04",
+   "Christmas holidays"
+  ],
+  [
+   "2027-02-15",
+   "2027-02-22",
+   "February holiday"
+  ],
+  [
+   "2027-03-26",
+   "2027-03-26",
+   "Good Friday"
+  ],
+  [
+   "2027-03-29",
+   "2027-03-29",
+   "Easter Monday"
+  ],
+  [
+   "2027-04-05",
+   "2027-04-19",
+   "Easter holidays"
+  ],
+  [
+   "2027-05-03",
+   "2027-05-03",
+   "May Day"
+  ],
+  [
+   "2027-05-24",
+   "2027-05-24",
+   "In-service day"
+  ],
+  [
+   "2027-06-30",
+   "2027-08-17",
+   "Summer holidays"
+  ]
+ ],
+ "girlsAnchor": "2026-12-04",
+ "plans": {},
+ "updated": "2026-11-28"
+}
