@@ -2,134 +2,35 @@
  "name": "Brayden",
  "view": "list",
  "steps": {
-  "morning": [
-   {
-    "id": "wake",
-    "label": "Wake up",
-    "pic": "☀️"
-   },
-   {
-    "id": "ipad1",
-    "label": "Get iPad",
-    "pic": "📱"
-   },
-   {
-    "id": "bfast",
-    "label": "Breakfast: Belvita and juice",
-    "pic": "🧃"
-   },
-   {
-    "id": "cave",
-    "label": "iPad in the little man cave",
-    "pic": "🛏️"
-   },
-   {
-    "id": "dress",
-    "label": "Get dressed",
-    "pic": "👕"
-   },
-   {
-    "id": "makebed",
-    "label": "Make my bed",
-    "pic": "🛏️"
-   },
-   {
-    "id": "shoes",
-    "label": "Shoes on",
-    "pic": "👟"
-   },
-   {
-    "id": "jacket",
-    "label": "Jacket on",
-    "pic": "🧥"
-   },
-   {
-    "id": "bag",
-    "label": "School bag on",
-    "pic": "🎒"
-   },
-   {
-    "id": "wait",
-    "label": "Wait for the bus",
-    "pic": "🚏"
-   },
-   {
-    "id": "bus",
-    "label": "Get on the bus",
-    "pic": "🚌"
-   }
-  ],
   "after": [
    {
     "id": "home",
     "label": "Home",
+    "optional": false,
     "pic": "🏠"
    },
    {
     "id": "ipad2",
     "label": "iPad",
+    "optional": false,
     "pic": "📱"
    },
    {
     "id": "snack",
     "label": "Snack",
+    "optional": false,
     "pic": "🍎"
    },
    {
     "id": "play",
     "label": "Play",
+    "optional": false,
     "pic": "🚗"
    },
    {
     "id": "dinner",
     "label": "Dinner",
-    "pic": "🍽️"
-   }
-  ],
-  "home": [
-   {
-    "id": "wake",
-    "label": "Wake up",
-    "pic": "☀️"
-   },
-   {
-    "id": "cave",
-    "label": "iPad in the little man cave",
-    "pic": "🛏️"
-   },
-   {
-    "id": "bfast",
-    "label": "Breakfast: Belvita and juice",
-    "pic": "🧃"
-   },
-   {
-    "id": "dress",
-    "label": "Get dressed",
-    "pic": "👕"
-   },
-   {
-    "id": "makebed",
-    "label": "Make my bed",
-    "pic": "🛏️"
-   },
-   {
-    "id": "play",
-    "label": "Play",
-    "pic": "🚗"
-   },
-   {
-    "id": "lunch",
-    "label": "Lunch",
-    "pic": "🥪"
-   },
-   {
-    "id": "snack",
-    "label": "Snack",
-    "pic": "🍎"
-   },
-   {
-    "id": "dinner",
-    "label": "Dinner",
+    "optional": false,
     "pic": "🍽️"
    }
   ],
@@ -137,28 +38,156 @@
    {
     "id": "juice",
     "label": "Bedtime juice",
+    "optional": false,
     "pic": "🧃"
    },
    {
     "id": "shower",
     "label": "Shower",
-    "pic": "🚿",
-    "optional": true
+    "optional": true,
+    "pic": "🚿"
    },
    {
     "id": "teeth",
     "label": "Teeth brushed",
+    "optional": false,
     "pic": "🪥"
    },
    {
     "id": "bed",
     "label": "Bed",
+    "optional": false,
     "pic": "🛏️"
    },
    {
     "id": "night",
     "label": "Good night from Mummy and Daddy",
+    "optional": false,
     "pic": "💤"
+   }
+  ],
+  "home": [
+   {
+    "id": "wake",
+    "label": "Wake up",
+    "optional": false,
+    "pic": "☀️"
+   },
+   {
+    "id": "cave",
+    "label": "iPad in the little man cave",
+    "optional": false,
+    "pic": "🛏️"
+   },
+   {
+    "id": "bfast",
+    "label": "Breakfast: Belvita and juice",
+    "optional": false,
+    "pic": "🧃"
+   },
+   {
+    "id": "dress",
+    "label": "Get dressed",
+    "optional": false,
+    "pic": "👕"
+   },
+   {
+    "id": "makebed",
+    "label": "Make my bed",
+    "optional": false,
+    "pic": "🛏️"
+   },
+   {
+    "id": "play",
+    "label": "Play",
+    "optional": false,
+    "pic": "🚗"
+   },
+   {
+    "id": "lunch",
+    "label": "Lunch",
+    "optional": false,
+    "pic": "🥪"
+   },
+   {
+    "id": "snack",
+    "label": "Snack",
+    "optional": false,
+    "pic": "🍎"
+   },
+   {
+    "id": "dinner",
+    "label": "Dinner",
+    "optional": false,
+    "pic": "🍽️"
+   }
+  ],
+  "morning": [
+   {
+    "id": "wake",
+    "label": "Wake up",
+    "optional": false,
+    "pic": "☀️"
+   },
+   {
+    "id": "ipad1",
+    "label": "Get iPad",
+    "optional": false,
+    "pic": "📱"
+   },
+   {
+    "id": "bfast",
+    "label": "Breakfast: Belvita and juice",
+    "optional": false,
+    "pic": "🧃"
+   },
+   {
+    "id": "cave",
+    "label": "iPad in the little man cave",
+    "optional": false,
+    "pic": "🛏️"
+   },
+   {
+    "id": "dress",
+    "label": "Get dressed",
+    "optional": false,
+    "pic": "👕"
+   },
+   {
+    "id": "makebed",
+    "label": "Make my bed",
+    "optional": false,
+    "pic": "🛏️"
+   },
+   {
+    "id": "shoes",
+    "label": "Shoes on",
+    "optional": false,
+    "pic": "👟"
+   },
+   {
+    "id": "jacket",
+    "label": "Jacket on",
+    "optional": false,
+    "pic": "🧥"
+   },
+   {
+    "id": "bag",
+    "label": "School bag on",
+    "optional": false,
+    "pic": "🎒"
+   },
+   {
+    "id": "wait",
+    "label": "Wait for the bus",
+    "optional": false,
+    "pic": "🚏"
+   },
+   {
+    "id": "bus",
+    "label": "Get on the bus",
+    "optional": false,
+    "pic": "🚌"
    }
   ]
  },
