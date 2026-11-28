@@ -244,6 +244,133 @@
   ]
  ],
  "girlsAnchor": "2026-12-04",
- "plans": {},
+ "plans": {
+  "2026-11-30": {
+   "title": "Nanny stays tonight",
+   "pic": "👵",
+   "replaceDay": false,
+   "routines": {
+    "bed": [
+     {
+      "id": "juice",
+      "label": "Bedtime juice",
+      "optional": false,
+      "pic": "🧃"
+     },
+     {
+      "id": "shower",
+      "label": "Shower",
+      "optional": true,
+      "pic": "🚿"
+     },
+     {
+      "id": "teeth",
+      "label": "Teeth brushed",
+      "optional": false,
+      "pic": "🪥"
+     },
+     {
+      "id": "nanny",
+      "label": "Nanny is staying tonight",
+      "optional": false,
+      "pic": "👵"
+     },
+     {
+      "id": "bed",
+      "label": "Bed",
+      "optional": false,
+      "pic": "🛏️"
+     },
+     {
+      "id": "night",
+      "label": "Good night from Mummy, Daddy and Nanny",
+      "optional": false,
+      "pic": "💤"
+     }
+    ]
+   }
+  },
+  "2026-12-01": {
+   "title": "Nanny gets me ready for school",
+   "pic": "👵",
+   "replaceDay": false,
+   "routines": {
+    "morning": [
+     {
+      "id": "wake",
+      "label": "Wake up. Nanny is here",
+      "optional": false,
+      "pic": "👵"
+     },
+     {
+      "id": "hosp",
+      "label": "Mummy and Daddy are at the hospital with Owen",
+      "optional": false,
+      "pic": "🏥"
+     },
+     {
+      "id": "ipad1",
+      "label": "Get iPad",
+      "optional": false,
+      "pic": "📱"
+     },
+     {
+      "id": "bfast",
+      "label": "Breakfast: Belvita and juice",
+      "optional": false,
+      "pic": "🧃"
+     },
+     {
+      "id": "cave",
+      "label": "iPad in the little man cave",
+      "optional": false,
+      "pic": "🛏️"
+     },
+     {
+      "id": "dress",
+      "label": "Get dressed",
+      "optional": false,
+      "pic": "👕"
+     },
+     {
+      "id": "makebed",
+      "label": "Make my bed",
+      "optional": false,
+      "pic": "🛏️"
+     },
+     {
+      "id": "shoes",
+      "label": "Shoes on",
+      "optional": false,
+      "pic": "👟"
+     },
+     {
+      "id": "jacket",
+      "label": "Jacket on",
+      "optional": false,
+      "pic": "🧥"
+     },
+     {
+      "id": "bag",
+      "label": "School bag on",
+      "optional": false,
+      "pic": "🎒"
+     },
+     {
+      "id": "wait",
+      "label": "Wait for the bus with Nanny",
+      "optional": false,
+      "pic": "🚏"
+     },
+     {
+      "id": "bus",
+      "label": "Nanny waves me onto the bus",
+      "optional": false,
+      "pic": "🚌"
+     }
+    ]
+   }
+  }
+ },
  "updated": "2026-11-28"
 }
