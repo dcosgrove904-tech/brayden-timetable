@@ -264,10 +264,61 @@
  "girlsAnchor": "2026-12-04",
  "plans": {
   "2026-11-30": {
-   "title": "Nanny stays tonight",
+   "title": "Nanny staying over",
    "pic": "👵",
    "replaceDay": false,
    "routines": {
+    "after": [
+     {
+      "id": "school",
+      "label": "School",
+      "optional": false,
+      "pic": "🏫"
+     },
+     {
+      "id": "home",
+      "label": "Home",
+      "optional": false,
+      "pic": "🏠"
+     },
+     {
+      "id": "snack",
+      "label": "Snack",
+      "optional": false,
+      "pic": "🍎"
+     },
+     {
+      "id": "car1",
+      "label": "Car",
+      "optional": false,
+      "pic": "🚗"
+     },
+     {
+      "id": "swim",
+      "label": "Swimming with Daddy",
+      "optional": false,
+      "pic": "🏊",
+      "sub": "swim"
+     },
+     {
+      "id": "car2",
+      "label": "Car",
+      "optional": false,
+      "pic": "🚗"
+     },
+     {
+      "id": "home2",
+      "label": "Home",
+      "optional": false,
+      "pic": "🏠"
+     },
+     {
+      "id": "dinner",
+      "label": "Dinner",
+      "optional": false,
+      "pic": "🍽️"
+     }
+    ],
     "bed": [
      {
       "id": "juice",
@@ -276,22 +327,10 @@
       "pic": "🧃"
      },
      {
-      "id": "shower",
-      "label": "Shower",
-      "optional": true,
-      "pic": "🚿"
-     },
-     {
       "id": "teeth",
-      "label": "Teeth brushed",
+      "label": "Teeth",
       "optional": false,
       "pic": "🪥"
-     },
-     {
-      "id": "nanny",
-      "label": "Nanny is staying tonight",
-      "optional": false,
-      "pic": "👵"
      },
      {
       "id": "bed",
@@ -301,9 +340,65 @@
      },
      {
       "id": "night",
-      "label": "Good night from Mummy, Daddy and Nanny",
+      "label": "Goodnight Daddy",
       "optional": false,
       "pic": "💤"
+     }
+    ],
+    "morning": [
+     {
+      "id": "wake",
+      "label": "Wake up",
+      "optional": false,
+      "pic": "☀️"
+     },
+     {
+      "id": "ipad1",
+      "label": "Get iPad",
+      "optional": false,
+      "pic": "📱"
+     },
+     {
+      "id": "bfast",
+      "label": "Belvita and juice",
+      "optional": false,
+      "pic": "🧃"
+     },
+     {
+      "id": "nappy",
+      "label": "Change nappy",
+      "optional": false,
+      "pic": "🧷"
+     },
+     {
+      "id": "dress",
+      "label": "School uniform on",
+      "optional": false,
+      "pic": "👕"
+     },
+     {
+      "id": "shoes",
+      "label": "Jacket and shoes on",
+      "optional": false,
+      "pic": "🧥"
+     },
+     {
+      "id": "bag",
+      "label": "School bag on",
+      "optional": false,
+      "pic": "🎒"
+     },
+     {
+      "id": "wait",
+      "label": "Wait for the bus",
+      "optional": false,
+      "pic": "🚏"
+     },
+     {
+      "id": "bus",
+      "label": "Bus",
+      "optional": false,
+      "pic": "🚌"
      }
     ]
    }
@@ -458,6 +553,12 @@
       "pic": "🧃"
      },
      {
+      "id": "nappy1",
+      "label": "Change nappy",
+      "optional": false,
+      "pic": "🧷"
+     },
+     {
       "id": "dress",
       "label": "Get dressed",
       "optional": false,
@@ -476,10 +577,22 @@
       "pic": "🥪"
      },
      {
+      "id": "nappy2",
+      "label": "Change nappy",
+      "optional": false,
+      "pic": "🧷"
+     },
+     {
       "id": "dinner",
       "label": "Dinner",
       "optional": false,
       "pic": "🍽️"
+     },
+     {
+      "id": "nappy3",
+      "label": "Change nappy",
+      "optional": false,
+      "pic": "🧷"
      },
      {
       "id": "car1",
@@ -509,5 +622,5 @@
    }
   }
  },
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }
