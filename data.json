@@ -276,7 +276,7 @@
  "girlsAnchor": "2026-12-04",
  "plans": {
   "2026-12-05": {
-   "title": "Granny and Grampa come",
+   "title": "Granny and Grampa are coming",
    "pic": "👵",
    "replaceDay": false,
    "routines": {
@@ -357,7 +357,7 @@
      },
      {
       "id": "granny",
-      "label": "Granny and Grampa come",
+      "label": "Granny and Grampa are here",
       "optional": false,
       "pic": "👵"
      },
@@ -387,53 +387,7 @@
      }
     ]
    }
-  },
-  "2026-12-04": {
-   "title": "Bus home early, McDonald's for lunch",
-   "pic": "🍔",
-   "replaceDay": false,
-   "routines": {
-    "after": [
-     {
-      "id": "school",
-      "label": "School",
-      "pic": "🏫"
-     },
-     {
-      "id": "bushome",
-      "label": "Bus",
-      "pic": "🚌"
-     },
-     {
-      "at": "13:05",
-      "id": "home",
-      "label": "Home, about 1:05pm",
-      "pic": "🏠"
-     },
-     {
-      "id": "ipad2",
-      "label": "iPad",
-      "pic": "📱"
-     },
-     {
-      "at": "13:30",
-      "id": "lunch",
-      "label": "McDonald's",
-      "pic": "🍔"
-     },
-     {
-      "id": "free",
-      "label": "Free time",
-      "pic": "🧸"
-     },
-     {
-      "id": "dinner",
-      "label": "Dinner",
-      "pic": "🍽️"
-     }
-    ]
-   }
   }
  },
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }
