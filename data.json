@@ -275,69 +275,6 @@
  ],
  "girlsAnchor": "2026-12-04",
  "plans": {
-  "2026-12-17": {
-   "title": "Today I am at home",
-   "pic": "🏠",
-   "replaceDay": true,
-   "routines": {
-    "home": [
-     {
-      "id": "wake",
-      "label": "Wake up",
-      "optional": false,
-      "pic": "☀️"
-     },
-     {
-      "id": "cave",
-      "label": "iPad in the little man cave",
-      "optional": false,
-      "pic": "🛏️"
-     },
-     {
-      "id": "bfast",
-      "label": "Breakfast: Belvita and juice",
-      "optional": false,
-      "pic": "🧃"
-     },
-     {
-      "id": "dress",
-      "label": "Get dressed",
-      "optional": false,
-      "pic": "👕"
-     },
-     {
-      "id": "makebed",
-      "label": "Make my bed",
-      "optional": false,
-      "pic": "🛏️"
-     },
-     {
-      "id": "play",
-      "label": "Play",
-      "optional": false,
-      "pic": "🚗"
-     },
-     {
-      "id": "lunch",
-      "label": "Lunch",
-      "optional": false,
-      "pic": "🥪"
-     },
-     {
-      "id": "snack",
-      "label": "Snack",
-      "optional": false,
-      "pic": "🍎"
-     },
-     {
-      "id": "dinner",
-      "label": "Dinner",
-      "optional": false,
-      "pic": "🍽️"
-     }
-    ]
-   }
-  },
   "2026-12-18": {
    "title": "Today I am at home",
    "pic": "🏠",
@@ -402,5 +339,5 @@
    }
   }
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
