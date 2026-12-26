@@ -275,50 +275,56 @@
  ],
  "girlsAnchor": "2026-12-04",
  "plans": {
-  "2026-12-25": {
-   "title": "It's Christmas Day",
-   "pic": "🎄",
+  "2026-12-29": {
+   "title": "Brooke, Nikita and Darcy are here",
+   "pic": "👧",
+   "routines": {}
+  },
+  "2026-12-26": {
+   "title": "Pops, Lolly and Aunty Freya are visiting",
+   "pic": "👵",
    "replaceDay": true,
    "routines": {
-    "bed": [
-     {
-      "at": "18:00",
-      "id": "xpjs",
-      "label": "Pyjamas on",
-      "optional": false,
-      "pic": "👕"
-     },
-     {
-      "id": "xteeth",
-      "label": "Brush my teeth",
-      "optional": false,
-      "pic": "🪥"
-     },
-     {
-      "id": "xbed",
-      "label": "Bed",
-      "optional": false,
-      "pic": "🛏️"
-     }
-    ],
     "home": [
      {
-      "at": "14:30",
-      "id": "xmaslunch",
-      "label": "Christmas lunch",
+      "at": "10:00",
+      "id": "xvisit",
+      "label": "Pops, Lolly and Aunty Freya are visiting",
       "optional": false,
-      "pic": "🎄"
+      "pic": "👵"
      },
      {
-      "at": "16:00",
-      "id": "xplay",
-      "label": "Play",
+      "at": "15:00",
+      "id": "xgirls",
+      "label": "Brooke, Nikita and Darcy are here",
       "optional": false,
-      "pic": "🚗"
+      "pic": "👧"
+     },
+     {
+      "id": "snack",
+      "label": "Snack",
+      "optional": false,
+      "pic": "🍎"
+     },
+     {
+      "id": "dinner",
+      "label": "Dinner",
+      "optional": false,
+      "pic": "🍽️"
      }
     ]
    }
+  },
+  "2026-12-28": {
+   "title": "Brooke, Nikita and Darcy are here",
+   "pic": "👧",
+   "routines": {}
+  },
+  "2026-12-27": {
+   "title": "Brooke, Nikita and Darcy are here",
+   "pic": "👧",
+   "routines": {}
   }
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
