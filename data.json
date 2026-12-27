@@ -280,41 +280,6 @@
    "pic": "👧",
    "routines": {}
   },
-  "2026-12-26": {
-   "title": "Pops, Lolly and Aunty Freya are visiting",
-   "pic": "👵",
-   "replaceDay": true,
-   "routines": {
-    "home": [
-     {
-      "at": "10:00",
-      "id": "xvisit",
-      "label": "Pops, Lolly and Aunty Freya are visiting",
-      "optional": false,
-      "pic": "👵"
-     },
-     {
-      "at": "15:00",
-      "id": "xgirls",
-      "label": "Brooke, Nikita and Darcy are here",
-      "optional": false,
-      "pic": "👧"
-     },
-     {
-      "id": "snack",
-      "label": "Snack",
-      "optional": false,
-      "pic": "🍎"
-     },
-     {
-      "id": "dinner",
-      "label": "Dinner",
-      "optional": false,
-      "pic": "🍽️"
-     }
-    ]
-   }
-  },
   "2026-12-28": {
    "title": "Brooke, Nikita and Darcy are here",
    "pic": "👧",
@@ -326,5 +291,5 @@
    "routines": {}
   }
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
