@@ -280,11 +280,78 @@
    "pic": "👧",
    "routines": {}
   },
-  "2026-12-28": {
-   "title": "Brooke, Nikita and Darcy are here",
-   "pic": "👧",
-   "routines": {}
+  "2026-12-30": {
+   "title": "We are going to a hotel in Aviemore",
+   "pic": "🏨",
+   "replaceDay": true,
+   "routines": {
+    "home": [
+     {
+      "id": "wake",
+      "label": "Wake up",
+      "optional": false,
+      "pic": "☀️"
+     },
+     {
+      "id": "cave",
+      "label": "iPad in the little man cave",
+      "optional": false,
+      "pic": "🛏️"
+     },
+     {
+      "id": "bfast",
+      "label": "Breakfast: Belvita and juice",
+      "optional": false,
+      "pic": "🧃"
+     },
+     {
+      "id": "dress",
+      "label": "Get dressed",
+      "optional": false,
+      "pic": "👕"
+     },
+     {
+      "id": "xpack",
+      "label": "Pack my bag",
+      "optional": false,
+      "pic": "🎒"
+     },
+     {
+      "id": "lunch",
+      "label": "Lunch",
+      "optional": false,
+      "pic": "🥪"
+     },
+     {
+      "id": "xcar",
+      "label": "Get in the car",
+      "optional": false,
+      "pic": "🚗"
+     },
+     {
+      "at": "16:00",
+      "id": "xhotel",
+      "label": "Arrive at the hotel",
+      "optional": false,
+      "pic": "🏨"
+     },
+     {
+      "at": "17:00",
+      "id": "dinner",
+      "label": "Dinner at the hotel",
+      "optional": false,
+      "pic": "🍽️"
+     },
+     {
+      "at": "19:00",
+      "id": "xkids",
+      "label": "Kids' party",
+      "optional": true,
+      "pic": "🎉"
+     }
+    ]
+   }
   }
  },
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
