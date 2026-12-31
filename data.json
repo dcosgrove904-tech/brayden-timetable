@@ -335,8 +335,8 @@
     ]
    }
   },
-  "2026-12-30": {
-   "title": "We are going to a hotel in Aviemore",
+  "2027-01-01": {
+   "title": "It's New Year's Day at the hotel",
    "pic": "🏨",
    "replaceDay": true,
    "routines": {
@@ -348,14 +348,15 @@
       "pic": "☀️"
      },
      {
-      "id": "cave",
-      "label": "iPad in the little man cave",
+      "id": "ipad1",
+      "label": "Get iPad",
       "optional": false,
-      "pic": "🛏️"
+      "pic": "📱"
      },
      {
+      "at": "09:00",
       "id": "bfast",
-      "label": "Breakfast: Belvita and juice",
+      "label": "Breakfast at the hotel",
       "optional": false,
       "pic": "🧃"
      },
@@ -366,29 +367,30 @@
       "pic": "👕"
      },
      {
-      "id": "xpack",
-      "label": "Pack my bag",
-      "optional": false,
-      "pic": "🎒"
+      "id": "xpool",
+      "label": "Hotel pool",
+      "optional": true,
+      "pic": "🏊"
      },
      {
+      "at": "12:30",
       "id": "lunch",
       "label": "Lunch",
       "optional": false,
       "pic": "🥪"
      },
      {
-      "id": "xcar",
-      "label": "Get in the car",
+      "at": "14:00",
+      "id": "xshow",
+      "label": "Cinderella show",
       "optional": false,
-      "pic": "🚗"
+      "pic": "👸"
      },
      {
-      "at": "16:00",
-      "id": "xhotel",
-      "label": "Arrive at the hotel",
+      "id": "play",
+      "label": "Play",
       "optional": false,
-      "pic": "🏨"
+      "pic": "🚗"
      },
      {
       "at": "17:00",
@@ -408,5 +410,5 @@
    }
   }
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
